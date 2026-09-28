@@ -1,0 +1,264 @@
+{
+  "vision_commit": "d0d56f942944b194f4bbf063a268e2d055c16542",
+  "data_commit": "2a6c7b488fbcbd0228827c9281e1c5a88425b79d",
+  "source_archive_directory": "data/elfin_citrus_data/pre_formal_probe_backup_20260811-221535/nbv_batches/",
+  "vision_config_sha256": "6e62e75f840d573368384a321925e6162ea0dfd70f3ac1523bbccf8a32a6ea9f",
+  "vision_planner_sha256": "0006aeff104f5236690e833c216d716d1120bd3eb6ceeadd224a55bf31b8abd5",
+  "vision_map_sha256": "ffcef24cc513f4b7036ab76ad7cc8298fc30c76d622108ab410cded1e72d614e",
+  "vision_launch_sha256": "ebbe5ad6ff9167f8f1818f2b5cf8851a10fcc3afdff745f89bc743aa95c624e3",
+  "vision_harvest_config_sha256": "82eb392270e8989625717e84fa21a0ef2e706960e1ed6091742f70fb512c8a57",
+  "historical_geometry_source": "Recorded formal probe entry poses support the +0.350m offset. Current harvest.yaml defaults to a 0.200m stroke and cannot stand in for the recorded runtime profile.",
+  "transform": "T_base_flange = T_base_color_optical @ inverse(T_flange_camera_link @ T_camera_link_color_optical)",
+  "optical_mount_translation_m": [
+    0,
+    0,
+    0
+  ],
+  "optical_mount_quaternion_xyzw": [
+    -0.5,
+    0.5,
+    -0.5,
+    0.5
+  ],
+  "geometry": "fruit_surface=center+target_radius*outward; flange_entry=fruit_surface+0.350*outward; flange_final=fruit_surface+0.200*outward; insertion=0.150m; selection_score_reference=center+1.60*outward",
+  "source_selection": "Same fixed-commit map fusion, target discovery and plan_approach_direction; pass config=cfg[planning] (the archived script passed nested cfg, which the planner ignored), and recover the true flange before selection. No change to the planner scoring function.",
+  "offline_base_prior": "P_k=1: preferred_outward is not supplied in the archived offline interface.",
+  "archived_nested_config_replay": {
+    "observed_with_unmodified_old_argument": "Ten safe scenes; every one of five weights selected the same index per scene because the planner ignored nested planning keys.",
+    "safe_scene_count": 10,
+    "w0_mean_flange_entry_distance_m": 0.3928662169459889,
+    "w06_mean_flange_entry_distance_m": 0.3928662169459889,
+    "mean_scene_reduction_pct": 0.0,
+    "scope": "Offline historical script only. The dashboard flattens planning settings and passes per-method weights to the live probe planner."
+  },
+  "calibration_and_archives": {
+    "g0001": {
+      "archive": "analysis\\inputs\\g0001.zip",
+      "original_archive_name": "semantic_nbv_batch_20260805-033606_g0001.zip",
+      "archive_sha256": "fc12c7f2fc576e4fdaedf94c1554d2983dbb228151194ee20ce4b6d39b00e26e",
+      "calibration_sha256": "7c760f70d1ebb27fda6c86e4c22e4e9f99e93f7943587406ba7f4c77e1a2827d",
+      "calibration_date": "2026-08-04T05:51:10",
+      "camera_serial": "234222302617",
+      "pose_child_frame": "camera_color_optical_frame",
+      "last_camera_xyz": [
+        -0.1749258311503518,
+        0.45081336700664165,
+        0.5833028866761112
+      ],
+      "recovered_flange_xyz": [
+        -0.08094684137731355,
+        0.49139343068433416,
+        0.4468592415050127
+      ],
+      "target_count": 1
+    },
+    "g0002": {
+      "archive": "analysis\\inputs\\g0002.zip",
+      "original_archive_name": "semantic_nbv_batch_20260805-033752_g0002.zip",
+      "archive_sha256": "ecbc1f158b06f2f1ceae74616f660f35eefd7d1761a54fc81f04bad5cb84f3fd",
+      "calibration_sha256": "7c760f70d1ebb27fda6c86e4c22e4e9f99e93f7943587406ba7f4c77e1a2827d",
+      "calibration_date": "2026-08-04T05:51:10",
+      "camera_serial": "234222302617",
+      "pose_child_frame": "camera_color_optical_frame",
+      "last_camera_xyz": [
+        -0.14608834811615531,
+        0.5129499447283485,
+        0.5952300936597986
+      ],
+      "recovered_flange_xyz": [
+        -0.055533739144195585,
+        0.5513194841647368,
+        0.45586258800730456
+      ],
+      "target_count": 2
+    },
+    "g0003": {
+      "archive": "analysis\\inputs\\g0003.zip",
+      "original_archive_name": "semantic_nbv_batch_20260805-133629_g0003.zip",
+      "archive_sha256": "007b12cdb2489b33e0c07778824cdcf30978c59fbc24779ebc2cc5d99b610262",
+      "calibration_sha256": "7c760f70d1ebb27fda6c86e4c22e4e9f99e93f7943587406ba7f4c77e1a2827d",
+      "calibration_date": "2026-08-04T05:51:10",
+      "camera_serial": "234222302617",
+      "pose_child_frame": "camera_color_optical_frame",
+      "last_camera_xyz": [
+        -0.11445412011675905,
+        0.16933033898101196,
+        0.5639918621691549
+      ],
+      "recovered_flange_xyz": [
+        -0.006495798459047866,
+        0.14095600289643734,
+        0.4350129560215494
+      ],
+      "target_count": 1
+    },
+    "g0004": {
+      "archive": "analysis\\inputs\\g0004.zip",
+      "original_archive_name": "semantic_nbv_batch_20260805-140032_g0004.zip",
+      "archive_sha256": "7913656ab0984c26932dacd469e0492061815fc962b92bcc3b3bdf6702579b73",
+      "calibration_sha256": "7c760f70d1ebb27fda6c86e4c22e4e9f99e93f7943587406ba7f4c77e1a2827d",
+      "calibration_date": "2026-08-04T05:51:10",
+      "camera_serial": "234222302617",
+      "pose_child_frame": "camera_color_optical_frame",
+      "last_camera_xyz": [
+        -0.10280483463075664,
+        0.18238274922278971,
+        0.6336443237971703
+      ],
+      "recovered_flange_xyz": [
+        0.04610106156007518,
+        0.12759812207621793,
+        0.5710237273257267
+      ],
+      "target_count": 0
+    },
+    "g0005": {
+      "archive": "analysis\\inputs\\g0005.zip",
+      "original_archive_name": "semantic_nbv_batch_20260805-140738_g0005.zip",
+      "archive_sha256": "ce9360c7d8335533503f11e6a5900f2fdb8beeb2f6ea10e50091a0d4097d5f71",
+      "calibration_sha256": "7c760f70d1ebb27fda6c86e4c22e4e9f99e93f7943587406ba7f4c77e1a2827d",
+      "calibration_date": "2026-08-04T05:51:10",
+      "camera_serial": "234222302617",
+      "pose_child_frame": "camera_color_optical_frame",
+      "last_camera_xyz": [
+        -0.16799174447330464,
+        0.5033755036932358,
+        0.44701339306622834
+      ],
+      "recovered_flange_xyz": [
+        -0.019787343857579187,
+        0.5516502929196884,
+        0.37772659231963457
+      ],
+      "target_count": 7
+    },
+    "g0006": {
+      "archive": "analysis\\inputs\\g0006.zip",
+      "original_archive_name": "semantic_nbv_batch_20260806-005830_g0006.zip",
+      "archive_sha256": "6bb50ed9e7e0bf9a2a1d61105a25dc04a49037afb80e5ff32e7d3be0d956fa20",
+      "calibration_sha256": "7c760f70d1ebb27fda6c86e4c22e4e9f99e93f7943587406ba7f4c77e1a2827d",
+      "calibration_date": "2026-08-04T05:51:10",
+      "camera_serial": "234222302617",
+      "pose_child_frame": "camera_color_optical_frame",
+      "last_camera_xyz": [
+        -0.22215953895565257,
+        0.33473288608960294,
+        0.42598465412623476
+      ],
+      "recovered_flange_xyz": [
+        -0.2705765470272159,
+        0.28170479698636075,
+        0.2712607856059583
+      ],
+      "target_count": 2
+    },
+    "g0007": {
+      "archive": "analysis\\inputs\\g0007.zip",
+      "original_archive_name": "semantic_nbv_batch_20260806-012100_g0007.zip",
+      "archive_sha256": "76415121c1436b50442ee096e523750b82c241f9e5a59acf7d8a8c37551a3a4b",
+      "calibration_sha256": "7c760f70d1ebb27fda6c86e4c22e4e9f99e93f7943587406ba7f4c77e1a2827d",
+      "calibration_date": "2026-08-04T05:51:10",
+      "camera_serial": "234222302617",
+      "pose_child_frame": "camera_color_optical_frame",
+      "last_camera_xyz": [
+        -0.03780408822657669,
+        0.45325136256441023,
+        0.5600725631749778
+      ],
+      "recovered_flange_xyz": [
+        0.09319356295522904,
+        0.4622963320520938,
+        0.4511989469668263
+      ],
+      "target_count": 2
+    },
+    "g0008": {
+      "archive": "analysis\\inputs\\g0008.zip",
+      "original_archive_name": "semantic_nbv_batch_20260806-021957_g0008.zip",
+      "archive_sha256": "81432b017f195fbba73c26d6530e3c8ec6142814648520b63d792337dc5e35eb",
+      "calibration_sha256": "7c760f70d1ebb27fda6c86e4c22e4e9f99e93f7943587406ba7f4c77e1a2827d",
+      "calibration_date": "2026-08-04T05:51:10",
+      "camera_serial": "234222302617",
+      "pose_child_frame": "camera_color_optical_frame",
+      "last_camera_xyz": [
+        -0.6852572445456805,
+        -0.08344538141881006,
+        0.2676234739622084
+      ],
+      "recovered_flange_xyz": [
+        -0.5485509585816278,
+        -0.0908344383716854,
+        0.1658764660962035
+      ],
+      "target_count": 1
+    },
+    "g0009": {
+      "archive": "analysis\\inputs\\g0009.zip",
+      "original_archive_name": "semantic_nbv_batch_20260806-025408_g0009.zip",
+      "archive_sha256": "0da91bafa7c69c86d01ef5a609e6919f47dea35d9a81138fce263f32d340e8ad",
+      "calibration_sha256": "7c760f70d1ebb27fda6c86e4c22e4e9f99e93f7943587406ba7f4c77e1a2827d",
+      "calibration_date": "2026-08-04T05:51:10",
+      "camera_serial": "234222302617",
+      "pose_child_frame": "camera_color_optical_frame",
+      "last_camera_xyz": [
+        -0.8830143209425839,
+        -0.2597735789827805,
+        0.10865540642164924
+      ],
+      "recovered_flange_xyz": [
+        -0.7326394073772683,
+        -0.3215438091591921,
+        0.05700771113328207
+      ],
+      "target_count": 3
+    },
+    "g0010": {
+      "archive": "analysis\\inputs\\g0010.zip",
+      "original_archive_name": "semantic_nbv_batch_20260806-034330_g0010.zip",
+      "archive_sha256": "40dd88e34d42202bfce8a6cc7c0eb29c61c1225d5adcc2cbead26e2ab69539ab",
+      "calibration_sha256": "7c760f70d1ebb27fda6c86e4c22e4e9f99e93f7943587406ba7f4c77e1a2827d",
+      "calibration_date": "2026-08-04T05:51:10",
+      "camera_serial": "234222302617",
+      "pose_child_frame": "camera_color_optical_frame",
+      "last_camera_xyz": [
+        0.21563988943802476,
+        0.0009431600556904854,
+        0.5713817536508429
+      ],
+      "recovered_flange_xyz": [
+        0.31897470997351646,
+        -0.022201739738874873,
+        0.43765857363772664
+      ],
+      "target_count": 4
+    },
+    "g0011": {
+      "archive": "analysis\\inputs\\g0011.zip",
+      "original_archive_name": "semantic_nbv_batch_20260806-091310_g0011.zip",
+      "archive_sha256": "2e1be511fedd18e40251ca8f6ceb09a27bcc405bc8e0915dbe2d086674daf8c9",
+      "calibration_sha256": "7c760f70d1ebb27fda6c86e4c22e4e9f99e93f7943587406ba7f4c77e1a2827d",
+      "calibration_date": "2026-08-04T05:51:10",
+      "camera_serial": "234222302617",
+      "pose_child_frame": "camera_color_optical_frame",
+      "last_camera_xyz": [
+        -0.05590572470514664,
+        0.28771846847386906,
+        0.5284047320232296
+      ],
+      "recovered_flange_xyz": [
+        0.09658625769633092,
+        0.23596367298730347,
+        0.47216153828537116
+      ],
+      "target_count": 1
+    }
+  },
+  "recorded_formal_entry_geometry": {
+    "file": "analysis/inputs/probe_trials.csv",
+    "sha256": "3cdaae928b1f3bc0de28bb182258cd28ea2b50cb4f84c05db01f693a358b10cf",
+    "rows": 48,
+    "standoff_plus_stroke_m_min": 0.34999855410599995,
+    "standoff_plus_stroke_m_max": 0.35000091989700005,
+    "transverse_residual_m_max": 9.649052572069678e-07
+  }
+}
